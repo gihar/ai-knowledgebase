@@ -1,10 +1,10 @@
 ---
 title: Agent looping
 created: 2026-06-09
-updated: 2026-06-14
+updated: 2026-11-16
 type: concept
 tags: [agent, workflow, automation, orchestration, coding-agent, ai-engineering, architecture-pattern]
-sources: [raw/articles/agent-looping-open-closed-fleet-2026-06-09.md, raw/articles/claude-code-dynamic-workflows-2026-06-09.md, raw/articles/codex-goal-mode-measurable-goals-2026-06-14.md]
+sources: [raw/articles/agent-looping-open-closed-fleet-2026-06-09.md, raw/articles/claude-code-dynamic-workflows-2026-06-09.md, raw/articles/codex-goal-mode-measurable-goals-2026-06-14.md, raw/articles/stanford-cs329a-syllabus-2026-11-16.md]
 confidence: medium
 ---
 
@@ -66,6 +66,8 @@ Agent looping уточняет [[agentic-coding-workflows]] и [[agent-abstracti
 
 ## Практические вопросы дизайна
 
+[[stanford-cs329a]] даёт исследовательский контекст для таких циклов: планирование, обратная связь от инструментов и кода, проверяющие модели, память и оценка долгосрочных задач вынесены в отдельные лекции и рекомендованные статьи. Улучшение цикла и улучшение весов модели — разные механизмы. ^[raw/articles/stanford-cs329a-syllabus-2026-11-16.md]
+
 - Какой критерий качества завершает цикл?
 - Что считается неудачей и когда цикл должен остановиться?
 - Какие проверки выполняет сам агент, а какие — внешний инструмент или человек?
@@ -80,3 +82,4 @@ Agent looping уточняет [[agentic-coding-workflows]] и [[agent-abstracti
 - [[agent-abstraction-levels]]
 - [[ai-engineering]]
 - [[codex-goal-mode]]
+- [[stanford-cs329a]]

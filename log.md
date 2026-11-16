@@ -279,3 +279,9 @@
 - Сохранены пересланное сообщение в `raw/articles/openai-apps-sdk-ui-forwarded-2026-11-14.md` и README OpenAI по фиксированному коммиту `0f00143` в `raw/articles/openai-apps-sdk-ui-readme-2026-11-14.md`; хеши тел источников зафиксированы.
 - Создана `entities/openai-apps-sdk-ui.md` с границей между UI-библиотекой и полным Apps SDK, зависимостями и оговоркой о непроверенных названиях отдельных компонентов.
 - Обновлены `concepts/agentic-frontend-stack.md` и `index.md`.
+
+## [2026-11-16] ingest | Stanford CS329A Self-Improving AI Agents
+- Сохранены пересланный текст и скриншот плейлиста в `raw/articles/stanford-cs329a-forwarded-2026-11-16.md` и `raw/assets/stanford-cs329a-playlist-2026-11-16.jpg`.
+- Сохранены официальный учебный план Stanford и фрагмент динамической коллекции DAIR.AI в `raw/articles/`; SHA256 тел зафиксированы.
+- Создана `entities/stanford-cs329a.md`; уточнено, что плейлист является частью программы, а подборка DAIR.AI — отдельный ресурс.
+- Обновлены `concepts/agent-looping.md` и `index.md`.
