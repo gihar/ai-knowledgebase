@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-06-03
-updated: 2026-06-05
+updated: 2026-11-28
 type: entity
 tags: [agent, devtools, open-source, ai-engineering, automation]
 sources: [raw/articles/opencode-ai-coding-agent-2026-06-03.md, raw/articles/opencode-rules-agents-config-2026-06-05.md]
@@ -68,6 +68,7 @@ OpenCode относится к [[agentic-coding-workflows]]: разработч�
 
 ## Связанные страницы
 
+- [[fff]] — поиск по файлам, используемый в OpenCode по данным README FFF.
 - [[agentic-coding-workflows]]
 - [[ai-engineering]]
 - [[openai-codex-python-sdk]]

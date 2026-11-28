@@ -2,7 +2,7 @@
 
 > Каталог контента. Каждая wiki-страница перечислена в разделе своего типа с кратким описанием.
 > Начинай отсюда, чтобы найти релевантные страницы для любого запроса.
-> Последнее обновление: 2026-11-16 | Всего страниц: 44
+> Последнее обновление: 2026-11-28 | Всего страниц: 45
 
 ## Сущности
 <!-- Внутри раздела — по алфавиту -->
@@ -13,6 +13,7 @@
 - [[claude-duet-agent]] — проактивное облачное приложение Anthropic на Opus 5.5: превью для US Pro/Max, лимиты, коннекторы, контроль действий и отличия от Dots.
 - [[copilotkit]] — open-source frontend stack для AI-агентов: AG-UI, shared state, frontend tools, generative/headless UI, persistent threads и Inspector.
 - [[cyber-security-skills]] — девять скиллов serejaris/cyber для разрешённого аудита хостов, веб-сервисов, секретов и проверки признаков взлома; без установки и запуска.
+- [[fff]] — Rust-библиотека и MCP-сервер для поиска путей, содержимого и объявлений на прогретом индексе репозитория.
 - [[fish-speech]] — open-source TTS/voice-cloning модель Fish Audio для локальной генерации речи, русского voice cloning и CLI-переозвучки видео.
 - [[lift]] — open-source 9B vision-модель Datalab для извлечения структурированного JSON из PDF/изображений по JSON Schema.
 - [[llm-checker]] — CLI-утилита для анализа локального железа и рекомендаций LLM под задачи вроде coding, reasoning и multimodal.
@@ -58,6 +59,7 @@
 - [[hermes-cron-failures-2026-08-05]] — снимок шести неуспешных запусков Hermes Cron, их общего сбоя авторизации Codex и приоритета восстановления.
 
 ## Исходники
+- [fff-readme-2026-11-28](raw/articles/fff-readme-2026-11-28.md) — снимок README FFF по фиксированному коммиту и график авторского бенчмарка.
 - [stanford-cs329a-forwarded-2026-11-16](raw/articles/stanford-cs329a-forwarded-2026-11-16.md) — пересланное сообщение о курсе, плейлисте и подборке DAIR.AI с сохранённым скриншотом лекций.
 - [stanford-cs329a-syllabus-2026-11-16](raw/articles/stanford-cs329a-syllabus-2026-11-16.md) — снимок официального учебного плана Stanford за осень 2025 года: темы и рекомендуемые публикации.
 - [dair-harness-engineering-excerpt-2026-11-16](raw/articles/dair-harness-engineering-excerpt-2026-11-16.md) — начало динамической подборки исследований Harness Engineering; отдельный ресурс, не литература курса.

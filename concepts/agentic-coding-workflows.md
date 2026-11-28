@@ -1,7 +1,7 @@
 ---
 title: Агентные рабочие процессы разработки
 created: 2026-06-02
-updated: 2026-10-20
+updated: 2026-11-28
 type: concept
 tags: [agent, tool-use, workflow, automation, ai-engineering, devtools]
 sources: [raw/articles/openai-codex-python-sdk-2026-06-02.md, raw/articles/opencode-ai-coding-agent-2026-06-03.md, raw/articles/opencode-rules-agents-config-2026-06-05.md, raw/articles/anthropic-ant-cli-claude-platform-2026-06-03.md, raw/articles/ai-agent-orchestration-vs-execution-2026-06-05.md, raw/articles/agent-looping-open-closed-fleet-2026-06-09.md, raw/articles/claude-code-dynamic-workflows-2026-06-09.md, raw/articles/claude-duet-vs-cowork-sandbox-2026-06-13.md, raw/articles/fish-speech-local-russian-voice-cloning-2026-06-14.md, raw/articles/codex-goal-mode-measurable-goals-2026-06-14.md, raw/articles/vibe-coding-prepayment-checklist-2026-10-20.md]
@@ -19,6 +19,10 @@ confidence: medium
 ## CLI/TUI coding agents
 
 [[opencode]] фиксирует другой вариант агентного workflow: не встроенный SDK, а автономный CLI/TUI-инструмент, который работает в репозитории, читает контекст, меняет файлы, запускает команды и подходит для bounded-задач вроде исправления бага, добавления тестов или PR review.
+
+## Поиск кода в долгих сессиях
+
+[[fff]] выносит поиск файлов и содержимого в отдельный MCP-инструмент с индексом, который используется повторно между запросами. Для пилота сравнивай его с `rg` и `fzf` на одном репозитории, отдельно измеряя холодный старт, повторный поиск и полноту выдачи; не переноси показатели прогретого бенчмарка на разовые вызовы. ^[raw/articles/fff-readme-2026-11-28.md]
 
 ## Проектные правила как часть агентного workflow
 

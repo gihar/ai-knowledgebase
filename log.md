@@ -285,3 +285,8 @@
 - Сохранены официальный учебный план Stanford и фрагмент динамической коллекции DAIR.AI в `raw/articles/`; SHA256 тел зафиксированы.
 - Создана `entities/stanford-cs329a.md`; уточнено, что плейлист является частью программы, а подборка DAIR.AI — отдельный ресурс.
 - Обновлены `concepts/agent-looping.md` и `index.md`.
+
+## [2026-11-28] ingest | FFF — поиск по репозиторию для AI-агентов
+- Сохранены README по коммиту `eb58401` в `raw/articles/fff-readme-2026-11-28.md` и график в `raw/assets/fff-benchmark-2026-11-28.png`; записан SHA256 тела.
+- Создана `entities/fff.md`: инструменты MCP, отличие от разовых CLI-вызовов, границы авторского теста и различие `main` и стабильного релиза.
+- Обновлены `entities/opencode.md`, `concepts/agentic-coding-workflows.md` и `index.md`.
