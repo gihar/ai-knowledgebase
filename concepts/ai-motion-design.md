@@ -1,7 +1,7 @@
 ---
 title: AI-моушн-дизайн — выбор инструментов по типу видео
 created: 2026-10-11
-updated: 2026-10-11
+updated: 2026-11-30
 type: concept
 tags: [agent, tool-use, workflow, automation, devtools, ai-engineering, open-source]
 sources: [raw/articles/motion-design-15-repos-forwarded-2026-10-11.md]
@@ -33,6 +33,7 @@ confidence: medium
 
 ## Связанные страницы
 
+- [[claude-animation-skills]] — отдельный набор для коротких роликов без съёмки: шаблоны с HyperFrames и движки для объясняющей анимации.
 - [[agent-skills]]
 - [[repo2video]]
 - [[ai-video-dubbing]]

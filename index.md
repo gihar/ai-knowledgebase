@@ -2,13 +2,14 @@
 
 > Каталог контента. Каждая wiki-страница перечислена в разделе своего типа с кратким описанием.
 > Начинай отсюда, чтобы найти релевантные страницы для любого запроса.
-> Последнее обновление: 2026-11-28 | Всего страниц: 45
+> Последнее обновление: 2026-11-30 | Всего страниц: 46
 
 ## Сущности
 <!-- Внутри раздела — по алфавиту -->
 - [[ant-cli]] — CLI для Claude Platform: вызовы API-ресурсов, OAuth, shell/YAML workflows и управление Claude Managed Agents из Git/CI.
 - [[astryx]] — открытая дизайн-система Meta для React и coding-агентов: компоненты, темы, шаблоны, CLI и оговорка о бета-статусе.
 - [[awesome-free-llm-apis]] — справочник permanently free LLM API с лимитами, OpenAI SDK compatibility, SDK, speed tiers и caveat по неподтверждённым соцсетевым метрикам.
+- [[claude-animation-skills]] — 11 скиллов Claude Code для коротких анимаций: карты, графики, 3D-сцены и объясняющие ролики с локальным рендером.
 - [[claude-code]] — coding-agent CLI/TUI от Anthropic; Dynamic Workflows переносят оркестрацию субагентов в исполняемые скрипты со structured outputs.
 - [[claude-duet-agent]] — проактивное облачное приложение Anthropic на Opus 5.5: превью для US Pro/Max, лимиты, коннекторы, контроль действий и отличия от Dots.
 - [[copilotkit]] — open-source frontend stack для AI-агентов: AG-UI, shared state, frontend tools, generative/headless UI, persistent threads и Inspector.
@@ -59,6 +60,8 @@
 - [[hermes-cron-failures-2026-08-05]] — снимок шести неуспешных запусков Hermes Cron, их общего сбоя авторизации Codex и приоритета восстановления.
 
 ## Исходники
+- [claude-animation-skills-forwarded-2026-11-30](raw/articles/claude-animation-skills-forwarded-2026-11-30.md) — пересланное сообщение с рекламным скриншотом.
+- [claude-animation-skills-readme-2026-11-30](raw/articles/claude-animation-skills-readme-2026-11-30.md) — снимок README по фиксированному коммиту с иллюстрациями, списком скиллов и требованиями.
 - [fff-readme-2026-11-28](raw/articles/fff-readme-2026-11-28.md) — снимок README FFF по фиксированному коммиту и график авторского бенчмарка.
 - [stanford-cs329a-forwarded-2026-11-16](raw/articles/stanford-cs329a-forwarded-2026-11-16.md) — пересланное сообщение о курсе, плейлисте и подборке DAIR.AI с сохранённым скриншотом лекций.
 - [stanford-cs329a-syllabus-2026-11-16](raw/articles/stanford-cs329a-syllabus-2026-11-16.md) — снимок официального учебного плана Stanford за осень 2025 года: темы и рекомендуемые публикации.

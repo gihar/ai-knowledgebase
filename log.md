@@ -290,3 +290,8 @@
 - Сохранены README по коммиту `eb58401` в `raw/articles/fff-readme-2026-11-28.md` и график в `raw/assets/fff-benchmark-2026-11-28.png`; записан SHA256 тела.
 - Создана `entities/fff.md`: инструменты MCP, отличие от разовых CLI-вызовов, границы авторского теста и различие `main` и стабильного релиза.
 - Обновлены `entities/opencode.md`, `concepts/agentic-coding-workflows.md` и `index.md`.
+
+## [2026-11-30] ingest | Claude Animation Skills — короткие ролики из кода
+- Сохранены пересланное сообщение с рекламным скриншотом и README по коммиту `86f7010` с двумя иллюстрациями и лицензией.
+- Создана `entities/claude-animation-skills.md`: проверены 11 каталогов скиллов и манифест плагина, разделены быстрый рендер через HyperFrames и объясняющие ролики с собственными движками. Установка и рендер не запускались.
+- Обновлены `entities/claude-code.md`, `concepts/ai-motion-design.md` и `index.md`.

@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-06-09
-updated: 2026-10-13
+updated: 2026-11-30
 type: entity
 tags: [claude, anthropic, coding-agent, cli, agent, workflow, devtools]
 sources: [raw/articles/claude-code-dynamic-workflows-2026-06-09.md, raw/articles/claude-code-dynamic-workflows-official-docs-2026-06-09.md, raw/articles/claude-duet-vs-cowork-sandbox-2026-06-13.md, raw/articles/turn-inspector-forwarded-2026-10-13.md]
@@ -43,3 +43,4 @@ Claude Code — coding-agent CLI/TUI от Anthropic для работы с ре�
 - [[agent-looping]]
 - [[opencode]]
 - [[turn-inspector]]
+- [[claude-animation-skills]] — сторонний плагин для программной анимации и локального рендера видео.
