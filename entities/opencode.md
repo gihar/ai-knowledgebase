@@ -1,7 +1,7 @@
 ---
 title: OpenCode
 created: 2026-06-03
-updated: 2026-11-28
+updated: 2026-12-02
 type: entity
 tags: [agent, devtools, open-source, ai-engineering, automation]
 sources: [raw/articles/opencode-ai-coding-agent-2026-06-03.md, raw/articles/opencode-rules-agents-config-2026-06-05.md]
@@ -13,6 +13,8 @@ confidence: medium
 OpenCode — open-source AI coding agent для автономной работы с кодом через CLI/TUI. По роли он похож на Claude Code или Codex CLI, но важная особенность — провайдер-независимость: инструмент можно подключать к разным LLM-провайдерам и моделям.
 
 ## Ключевые возможности
+
+Клиент-серверная архитектура OpenCode в сравнении с Pi, Hermes и OpenClaw разобрана в [[agent-harnesses]].
 
 - запуск одноразовых задач через `opencode run "..."`;
 - интерактивная работа в терминальном TUI;

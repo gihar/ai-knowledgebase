@@ -1,7 +1,7 @@
 ---
 title: Agent looping
 created: 2026-06-09
-updated: 2026-11-16
+updated: 2026-12-02
 type: concept
 tags: [agent, workflow, automation, orchestration, coding-agent, ai-engineering, architecture-pattern]
 sources: [raw/articles/agent-looping-open-closed-fleet-2026-06-09.md, raw/articles/claude-code-dynamic-workflows-2026-06-09.md, raw/articles/codex-goal-mode-measurable-goals-2026-06-14.md, raw/articles/stanford-cs329a-syllabus-2026-11-16.md]
@@ -11,6 +11,8 @@ confidence: medium
 # Agent looping
 
 Agent looping — паттерн агентной работы, где агент или дерево агентов не ждут отдельного человеческого промпта на каждый шаг, а повторяют заранее заданный цикл: исследование → планирование → выполнение → проверка → исправление → новый проход до достижения цели или условия остановки.
+
+См. [[agent-harnesses]] — как разные среды исполнения сохраняют состояние и управляют этим циклом.
 
 ## Ключевая идея
 
