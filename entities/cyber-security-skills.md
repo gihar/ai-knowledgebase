@@ -1,7 +1,7 @@
 ---
 title: cyber — скиллы безопасности для AI-агентов
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-05
 type: entity
 tags: [agent, security, open-source, devtools, automation]
 sources: [raw/articles/cyber-security-skills-readme-2026-11-04.md]
@@ -38,5 +38,6 @@ README требует проверять только собственные с�
 ## Связанные страницы
 
 - [[agent-skills]]
+- [[post-quantum-cryptography-check]] — отдельный скилл Claude Code Templates; проверяет настройки транспортной защиты и гибридный обмен ключами.
 - [[agentic-coding-workflows]]
 - [[ai-engineering]]

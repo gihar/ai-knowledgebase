@@ -2,7 +2,7 @@
 
 > Каталог контента. Каждая wiki-страница перечислена в разделе своего типа с кратким описанием.
 > Начинай отсюда, чтобы найти релевантные страницы для любого запроса.
-> Последнее обновление: 2026-12-02 | Всего страниц: 47
+> Последнее обновление: 2026-12-05 | Всего страниц: 48
 
 ## Сущности
 <!-- Внутри раздела — по алфавиту -->
@@ -24,6 +24,7 @@
 - [[openai-codex-app]] — настольное приложение OpenAI для параллельной работы над потоками Codex с деревом задач, Git, встроенным браузером и режимом обзора.
 - [[openai-codex-python-sdk]] — заявленный Python SDK для встраивания сессий Codex, шагов агента, потоковых обновлений, изображений и управления sandbox в Python-приложения.
 - [[open-minis]] — open-source основа для мобильного AI-агента на iOS и Android: shell, браузер, Skills, память и доступ к возможностям смартфона.
+- [[post-quantum-cryptography-check]] — скилл Claude Code для проверки TLS и гибридного обмена ключами; шкала 0–4 не заменяет полный аудит.
 - [[revealjs]] — открытый HTML-фреймворк для презентаций, полезный для поддерживаемых слайдов, сгенерированных с помощью AI.
 - [[repo2video]] — скилл Claude Code для обучающих MP4-видео из GitHub-репозиториев с архитектурными схемами, подсветкой кода и озвучкой.
 - [[screenshot-to-code]] — open-source-инструмент, превращающий скриншоты, Figma-макеты и записи экрана в frontend-код.
@@ -111,4 +112,6 @@
 - [screenshot-to-code-2026-08-27](raw/articles/screenshot-to-code-2026-08-27.md) — README репозитория Screenshot to Code: генерация frontend-кода из скриншотов, поддерживаемые стеки, локальный запуск и API-ключи.
 - [screenshot-to-code-forwarded-2026-08-27](raw/articles/screenshot-to-code-forwarded-2026-08-27.md) — пересланное описание инструмента, сценарий использования при вайбкодинге, запись экрана и промпт для Codex/Claude Code.
 - [turn-inspector-forwarded-2026-10-13](raw/articles/turn-inspector-forwarded-2026-10-13.md) — пересланный пост с командой установки мода и прикреплённым видео о заполнении контекста Claude Code.
+- [post-quantum-cryptography-check-forwarded-2026-12-05](raw/articles/post-quantum-cryptography-check-forwarded-2026-12-05.md) — пересланное описание TLS-скилла для Claude Code.
+- [post-quantum-cryptography-check-upstream-2026-12-05](raw/articles/post-quantum-cryptography-check-upstream-2026-12-05.md) — карточка документации скилла по коммиту `7a8005e` и ссылка на уточнения оценки.
 - [vibe-coding-prepayment-checklist-2026-10-20](raw/articles/vibe-coding-prepayment-checklist-2026-10-20.md) — предоставленные пользователем 23 проверки перед первым платежом и полный промпт для пяти субагентов; тарифные утверждения отдельно не проверялись.
