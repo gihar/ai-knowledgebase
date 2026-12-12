@@ -1,7 +1,7 @@
 ---
 title: Дизайн-скиллы для AI-агентов — Impeccable, Taste Skill, unslop, Hallmark и AI Design Skills
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-12
 type: concept
 tags: [agent, ai-engineering, devtools, workflow, eval, open-source]
 sources: [raw/articles/impeccable-readme-2026-10-31.md, raw/articles/taste-skill-readme-2026-10-31.md, raw/articles/unslop-readme-2026-10-31.md, raw/articles/hallmark-readme-2026-10-31.md, raw/articles/ai-design-skills-readme-2026-10-31.md]
@@ -35,3 +35,7 @@ confidence: high
 - [unslop README](../raw/articles/unslop-readme-2026-10-31.md) · [репозиторий](https://github.com/heydamir/unslop)
 - [Hallmark README](../raw/articles/hallmark-readme-2026-10-31.md) · [репозиторий](https://github.com/Nutlope/hallmark)
 - [AI Design Skills README](../raw/articles/ai-design-skills-readme-2026-10-31.md) · [репозиторий](https://github.com/elayadesign/ai-design-skills)
+
+## Узкие дизайн-задачи
+
+- [[icon-design]] — для подбора, создания и проверки SVG-иконок в контексте существующей библиотеки, а не для редизайна всего интерфейса. ^[raw/articles/icon-design-upstream-2026-12-12.md]
