@@ -1,7 +1,7 @@
 ---
 title: Fish Speech
 created: 2026-06-14
-updated: 2026-06-14
+updated: 2026-12-15
 type: entity
 tags: [tts, voice-cloning, speech-generation, local-ai, multimodal-audio]
 sources: [raw/articles/fish-speech-local-russian-voice-cloning-2026-06-14.md]
@@ -32,3 +32,4 @@ Fish Speech — open-source TTS/voice-cloning проект от Fish Audio. Ре
 - [[ai-video-dubbing]]
 - [[ai-engineering]]
 - [[agentic-coding-workflows]]
+- [[irodori-cpu]] — CPU-вариант для японской речи, не замена русскоязычному TTS.

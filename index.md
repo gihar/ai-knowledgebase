@@ -2,7 +2,7 @@
 
 > Каталог контента. Каждая wiki-страница перечислена в разделе своего типа с кратким описанием.
 > Начинай отсюда, чтобы найти релевантные страницы для любого запроса.
-> Последнее обновление: 2026-12-12 | Всего страниц: 49
+> Последнее обновление: 2026-12-15 | Всего страниц: 50
 
 ## Сущности
 <!-- Внутри раздела — по алфавиту -->
@@ -17,6 +17,7 @@
 - [[fff]] — Rust-библиотека и MCP-сервер для поиска путей, содержимого и объявлений на прогретом индексе репозитория.
 - [[fish-speech]] — open-source TTS/voice-cloning модель Fish Audio для локальной генерации речи, русского voice cloning и CLI-переозвучки видео.
 - [[icon-design]] — скилл Claude Code, Codex и Cursor для подбора, построения и проверки SVG-иконок.
+- [[irodori-cpu]] — CPU-рантайм для японского Irodori-TTS; Muse, голос по образцу и разные режимы синтеза.
 - [[lift]] — open-source 9B vision-модель Datalab для извлечения структурированного JSON из PDF/изображений по JSON Schema.
 - [[llm-checker]] — CLI-утилита для анализа локального железа и рекомендаций LLM под задачи вроде coding, reasoning и multimodal.
 - [[ollama]] — инструмент для локального запуска моделей; релиз 0.24 (по источнику) добавляет поддержку настольного OpenAI Codex App.
@@ -81,6 +82,8 @@
 - [impeccable-readme-2026-10-31](raw/articles/impeccable-readme-2026-10-31.md) — README pbakaus/impeccable: команды, детекторы, контекст продукта и поддерживаемые агенты.
 - [icon-design-forwarded-2026-12-12](raw/articles/icon-design-forwarded-2026-12-12.md) — пересланная заметка с демонстрацией построения SVG-иконок.
 - [icon-design-upstream-2026-12-12](raw/articles/icon-design-upstream-2026-12-12.md) — документация Icon Design по коммиту `da41f91`.
+- [irodori-cpu-forwarded-2026-12-15](raw/articles/irodori-cpu-forwarded-2026-12-15.md) — пересланная заметка с демо Muse.
+- [irodori-cpu-upstream-2026-12-15](raw/articles/irodori-cpu-upstream-2026-12-15.md) — документация по коммиту `635b93f`.
 - [taste-skill-readme-2026-10-31](raw/articles/taste-skill-readme-2026-10-31.md) — README Leonxlnx/taste-skill: арт-дирекшн, изображения и браузерная проверка.
 - [unslop-readme-2026-10-31](raw/articles/unslop-readme-2026-10-31.md) — README heydamir/unslop: этапы переработки UI и лицензия CC BY 4.0.
 - [agent-skills-linux-foundation-best-practices-forwarded-2026-10-25](raw/articles/agent-skills-linux-foundation-best-practices-forwarded-2026-10-25.md) — полный пересланный текст о передаче Agent Skills фонду, шесть правил и промпт для Claude Code; хронология стандарта уточнена в [[agent-skills]].
